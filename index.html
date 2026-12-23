@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FORMA — студия 3D-печати</title>
+  <meta name="description" content="Концепция сайта студии прототипирования и 3D-печати FORMA">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="FORMA, на главную"><span class="mark" aria-hidden="true">◈</span> FORMA<span class="dot">.</span></a>
+      <nav aria-label="Основная навигация">
+        <a href="#services">Услуги</a><a href="#process">Как работаем</a>
+      </nav>
+      <button class="outline" data-open>Обсудить заказ <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="signal"></span> Студия аддитивного производства</div>
+          <h1>Из идеи<br>в <em>форму.</em></h1>
+          <p>3D-печать, моделирование и прототипирование для дизайнеров, инженеров и небольших команд.</p>
+          <button class="primary" data-open>Рассчитать заказ <span aria-hidden="true">↗</span></button>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/hero.png" alt="Скульптурная спиральная форма с фактурой 3D-печати">
+          <figcaption><span>FORM STUDY / 001</span><span>FDM · POLYMER</span></figcaption>
+        </figure>
+      </div>
+      <div class="wrap hero-foot"><span>01 / 03</span><a href="#services">Листайте вниз ↓</a></div>
+    </section>
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-label"><span>01 / УСЛУГИ</span><span>FORMA STUDIO</span></div>
+        <div class="section-heading"><h2>От модели<br>до детали</h2><p>Выберите подходящий способ работы. Если файла пока нет, начнём с задачи.</p></div>
+        <div class="service-grid">
+          <article><span class="number">01</span><h3>3D-печать</h3><p>Изготовление деталей и объектов по готовой 3D-модели.</p></article>
+          <article><span class="number">02</span><h3>Моделирование</h3><p>Подготовка цифровой модели по эскизу или размерам.</p></article>
+          <article><span class="number">03</span><h3>Прототипы</h3><p>Проверка формы и сборки перед выпуском серии.</p></article>
+        </div>
+        <figure class="samples"><img src="assets/samples.png" alt="Три концептуальных образца напечатанных деталей"><figcaption>Материалы и формы · визуальная концепция</figcaption></figure>
+      </div>
+    </section>
+    <section class="process" id="process">
+      <div class="wrap">
+        <div class="section-label"><span>02 / ПРОЦЕСС</span><span>FORMA STUDIO</span></div>
+        <h2>Как устроен заказ</h2>
+        <div class="steps">
+          <article><span>01</span><h3>Опишите задачу</h3><p>Укажите размеры, назначение и приложите сведения о модели.</p></article>
+          <article><span>02</span><h3>Согласуйте детали</h3><p>Обсудите материал, стоимость и срок изготовления.</p></article>
+          <article><span>03</span><h3>Получите изделие</h3><p>После согласования студия приступает к печати.</p></article>
+        </div>
+        <button class="primary" data-open>Обсудить заказ ↗</button>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#top">◈ FORMA<span class="dot">.</span></a><span>Учебная концепция · 2026</span></div></footer>
+  <dialog id="order">
+    <form id="order-form">
+      <button class="close" type="button" aria-label="Закрыть">×</button>
+      <div class="eyebrow">Заявка / прототип</div>
+      <h2>Опишите задачу</h2>
+      <p>Форма демонстрирует сценарий. Данные никуда не отправляются.</p>
+      <label>Услуга<select name="service"><option>3D-печать</option><option>Моделирование</option><option>Прототипирование</option></select></label>
+      <label>Описание<textarea name="description" required minlength="10" placeholder="Размеры, назначение, пожелания"></textarea></label>
+      <label>Контакт<input name="contact" required placeholder="Email или мессенджер"></label>
+      <button class="primary" type="submit">Завершить демо ↗</button>
+      <p id="status" role="status" hidden></p>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
